@@ -14,17 +14,6 @@
 
 ---
 
-## Demo
-
-<!-- Replace with actual screenshot -->
-<p align="center">
-  <img src="docs/assets/queue-ui-screenshot.png" alt="Queue Management UI" width="800" />
-  <br />
-  <em>Queue Management — Review, edit, approve or reject AI-generated posts before publishing</em>
-</p>
-
----
-
 ## What It Does
 
 ai-social-engine generates Twitter/X content that sounds like **you**, not like a bot. It learns your writing style from examples, validates every draft against your voice profile, catches AI-sounding phrases, and maintains a human-in-the-loop review queue.
